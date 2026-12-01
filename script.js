@@ -1,6 +1,6 @@
 // ====== CONFIG ======
-const SUPABASE_URL = "https://SEU-PROJETO.supabase.co";
-const SUPABASE_ANON_KEY = "SUA_ANON_PUBLIC_KEY";
+const SUPABASE_URL = "https://otydgazgwfnnponbkxgz.supabase.co";
+const SUPABASE_ANON_KEY = "sb_publishable_oQI9fjRD02P2bExq87ySLw_JZJ6cVIh";
 const db = supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY);
 
 // ====== ESTADO ======
